@@ -121,3 +121,18 @@ SELECT SUM(amount) AS total_mars FROM deliveries WHERE status = 'delivered' AND 
 
 -- Calculer le nombre de livraisons effectuées pendant mars 2026
 SELECT COUNT(*) AS nombre_livraisons_mars FROM deliveries WHERE status = 'delivered' AND delivery_date >= '2026-03-01' AND delivery_date < '2026-04-01';
+
+
+-- Modifier une livraison existante
+UPDATE deliveries
+SET amount = 750,
+    status = 'delivered'
+WHERE id = 1;
+
+
+
+
+
+-- Supprimer une livraison existante
+DELETE FROM deliveries
+WHERE id = 31;
